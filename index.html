@@ -656,7 +656,7 @@ const ADMIN = {
     {k:B('نسبة الإكمال','Completion'), v:'68%', d:'-2.3%', up:false}
   ],
   chart:[42,58,49,71,64,83,77,92],
-  chartX:[B('١','1'),B('٥','5'),B('٩','9'),B('١٣','13'),B('١٧','17'),B('٢١','21'),B('٢٥','25'),B('٢٩','29')],
+  chartX:[B('1','1'),B('5','5'),B('9','9'),B('13','13'),B('17','17'),B('21','21'),B('25','25'),B('29','29')],
   students:[
     {n:B('أحمد محمود','Ahmed Mahmoud'), c:B('الأحياء','Biology'), p:82, s:B('نشط','Active')},
     {n:B('مريم سامي','Mariam Samy'), c:B('التمريض','Nursing'), p:64, s:B('نشط','Active')},
@@ -1349,7 +1349,7 @@ ACCOUNT_SUB.wallet=()=>`<div class="sec" style="margin-top:12px">
 ACCOUNT_SUB.settings=()=>{
   const accents=[['cobalt','#0B47A8','#3C7BFF'],['emerald','#06694E','#10B981'],['violet','#4A2BC9','#8B6BFF'],['amber','#A85400','#F59E0B'],['rose','#A8103F','#FB5C86']];
   return `<div class="sec" style="margin-top:12px">
-    <div class="card pad"><div class="row between"><span style="font-weight:800">${t('accent')}</span><span class="tiny faint">${({cobalt:t('accent'),emerald:S.lang==='ar'?'زمردي':'Emerald',violet:S.lang==='ar'?'بنفسجي':'Violet',amber:S.lang==='ar'?'عنبري':'Amber',rose:S.lang==='ar'?'وردي':'Rose'})[S.accent]}</span></div>
+    <div class="card pad"><div class="row between"><span style="font-weight:800">${t('accent')}</span><span class="tiny faint">${({cobalt:S.lang==='ar'?'كوبالت':'Cobalt',emerald:S.lang==='ar'?'زمردي':'Emerald',violet:S.lang==='ar'?'بنفسجي':'Violet',amber:S.lang==='ar'?'عنبري':'Amber',rose:S.lang==='ar'?'وردي':'Rose'})[S.accent]}</span></div>
       <div class="row" style="gap:12px;margin-top:14px">${accents.map(([k,a,b])=>`<button data-act="accent" data-id="${k}" style="width:44px;height:44px;border-radius:15px;background:linear-gradient(150deg,${a},${b});box-shadow:0 8px 18px -10px ${a};position:relative;${S.accent===k?'outline:2.5px solid var(--ink);outline-offset:3px':''}">
         ${S.accent===k?`<span style="position:absolute;inset:0;display:grid;place-items:center;color:#fff">${icon('check','sm')}</span>`:''}</button>`).join('')}</div></div>
     <div class="card pad" style="margin-top:12px"><div class="row between"><div><div style="font-weight:800">${t('dark')}</div><div class="tiny faint">${S.lang==='ar'?'وضع ليلي مريح للعين':'Easier on the eyes at night'}</div></div>
